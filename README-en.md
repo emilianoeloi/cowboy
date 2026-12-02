@@ -172,49 +172,42 @@ cowboy/
 ├── README.md                           ← Portuguese README
 ├── README-en.md                        ← You are here
 ├── AGENTS.md                           ← Global agent instructions
+├── CLAUDE.md                           ← Claude Code-specific rules
 ├── LICENSE                             ← MIT License
 ├── CONTRIBUTING.md                     ← How to contribute
 ├── SECURITY.md                         ← Security policy
 ├── CODE_OF_CONDUCT.md                  ← Code of conduct
+├── Makefile                            ← Build, tests and APM installation
+├── apm.yml / apm.lock.yaml             ← Harness manifest and lockfile
 ├── src/
 │   └── CALCULADORA.cbl                 ← COBOL program
 ├── tests/
 │   ├── fitness/                        ← Architecture fitness functions (sensors)
 │   └── unit/                           ← Functional unit tests of the calculator
 ├── docs/
-│   ├── TUTORIAL.md                     ← Step-by-step tutorial (PT)
-│   └── LEITURA_VOZ_ALTA.md             ← Read-aloud version (PT)
+│   ├── index.md                        ← Wiki catalog
+│   ├── AGENTS.md                       ← Wiki schema and operations
+│   ├── overview.md / setup.md
+│   ├── structure.md / architecture.md
+│   ├── calculadora.md / tutorial.md
+│   ├── apm.md / collaboration.md
+│   └── log.md                            ← Append-only history
 └── .github/
     ├── copilot-instructions.md         ← Copilot instructions
-    ├── agents/
-    │   ├── cobol-vibecoder.agent.md        ← Orchestrator agent
-    │   ├── cobol-planner.agent.md          ← Planner agent
-    │   ├── cobol-coder.agent.md            ← Coder agent
-    │   ├── cobol-reviewer.agent.md         ← Reviewer agent
-    │   └── readme-writer.agent.md          ← Documentation agent
-    ├── skills/
-    │   ├── cobol-calculadora/
-    │   │   └── SKILL.md                    ← COBOL skill
-    │   └── readme-manutencao/
-    │       └── SKILL.md                    ← README maintenance skill
-    ├── prompts/
-    │   ├── criar-programa.prompt.md        ← Prompt: create program
-    │   ├── implementar-soma.prompt.md      ← Prompt: implement sum
-    │   ├── implementar-subtracao.prompt.md ← Prompt: implement subtraction
-    │   ├── implementar-log.prompt.md       ← Prompt: implement logarithm
-    │   ├── testar-programa.prompt.md       ← Prompt: test program
-    │   ├── atualizar-readme.prompt.md      ← Prompt: update READMEs
-    │   └── manutencao-repositorio.prompt.md ← Prompt: repository maintenance
     ├── ISSUE_TEMPLATE/
-    │   ├── bug_report.yml
-    │   └── feature_request.yml
-    └── PULL_REQUEST_TEMPLATE/
-        └── pull_request_template.md        ← PR template
+    ├── PULL_REQUEST_TEMPLATE/
+    ├── skills/conversa-release/
+    └── workflows/                      ← CI
 ```
+
+APM-installed agent and prompt directories are generated output ignored by Git.
 
 ---
 
 ## How to use the tutorial 📖
+
+The updated walkthrough is in [docs/tutorial.md](./docs/tutorial.md); consult
+the [wiki](./docs/index.md) for the current architecture and behavior.
 
 ### Step 1 — Set up your environment
 

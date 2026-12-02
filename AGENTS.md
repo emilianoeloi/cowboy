@@ -2,10 +2,24 @@
 
 ## Sobre Este Projeto
 
-Este é o projeto Calculadora COBOL.
-Uma calculadora com soma, subtração, multiplicação e divisão.
-Escrita em COBOL.
-Para aprender Agent Mode.
+Este é o projeto Calculadora COBOL, com soma, subtração, multiplicação,
+divisão, logaritmo base 10 e juros simples.
+O projeto usa COBOL para ensinar Agent Mode.
+
+## Antes de escrever código — leitura obrigatória da wiki
+
+A wiki do projeto fica em `docs/` e seu catálogo está em `docs/index.md`.
+Antes de criar ou editar código em `src/`:
+
+1. Leia `docs/AGENTS.md` e `docs/index.md`.
+2. Leia as páginas relacionadas à tarefa:
+   - Calculadora: `docs/calculadora.md` e `docs/architecture.md`.
+   - Estrutura do repositório: `docs/structure.md`.
+   - Build, testes ou dependências: `docs/setup.md` e `docs/apm.md`.
+3. Na primeira resposta substantiva, comece com `Wiki: <páginas lidas>`.
+   Se nenhuma página for aplicável, escreva `Wiki: none` e explique o motivo.
+4. Se a mudança alterar algo documentado, atualize as páginas afetadas e
+   acrescente uma entrada ao `docs/log.md` na mesma tarefa.
 
 ---
 
@@ -71,30 +85,28 @@ PROCEDURE DIVISION.
 
 ```
 cowboy/
-├── AGENTS.md                         ← Este arquivo
-├── src/
-│   └── CALCULADORA.cbl                     ← Programa principal
-├── docs/
-│   ├── TUTORIAL.md                         ← Tutorial passo a passo
-│   └── LEITURA_VOZ_ALTA.md                 ← Versão para leitura em voz alta
+├── AGENTS.md
+├── CLAUDE.md
+├── Makefile
+├── apm.yml / apm.lock.yaml
+├── src/CALCULADORA.cbl
+├── tests/
+│   ├── fitness/
+│   └── unit/
+├── docs/                         ← Wiki Obsidian do projeto
+│   ├── AGENTS.md                 ← Schema e operações da wiki
+│   ├── index.md                  ← Catálogo de páginas
+│   └── *.md                      ← Páginas de domínio
 └── .github/
-    ├── copilot-instructions.md             ← Instruções do Copilot
-    ├── agents/
-    │   ├── cobol-planner.agent.md          ← Agente planejador
-    │   ├── cobol-coder.agent.md            ← Agente programador
-    │   ├── cobol-reviewer.agent.md         ← Agente revisor
-    │   └── readme-writer.agent.md          ← Agente de documentação
-    ├── skills/
-    │   ├── cobol-calculadora/SKILL.md      ← Skill de COBOL
-    │   └── readme-manutencao/SKILL.md      ← Skill de READMEs
-    └── prompts/
-        ├── criar-programa.prompt.md
-        ├── implementar-soma.prompt.md
-        ├── implementar-subtracao.prompt.md
-        ├── testar-programa.prompt.md
-        ├── atualizar-readme.prompt.md
-        └── manutencao-repositorio.prompt.md
+    ├── copilot-instructions.md
+    ├── ISSUE_TEMPLATE/
+    ├── PULL_REQUEST_TEMPLATE/
+    ├── skills/conversa-release/
+    └── workflows/
 ```
+
+Agentes e prompts instalados pelo APM são artefatos ignorados pelo Git. Consulte
+`docs/apm.md` para a origem e o fluxo de instalação.
 
 ---
 

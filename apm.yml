@@ -3,8 +3,14 @@ version: "0.1.0"
 description: Calculadora COBOL com harness de desenvolvimento distribuído via APM.
 author: Emiliano Barbosa
 license: MIT
-targets: [claude, copilot]
+targets: [claude, copilot, vscode]
 dependencies:
   apm:
     - emilianoeloi/apm#v0.1.0
+    - git: emilianoeloi/llm-wiki
+      ref: fix/llm-wiki-skill-frontmatter
+      path: skills/llm-wiki
+    - git: emilianoeloi/llm-wiki
+      ref: fix/llm-wiki-skill-frontmatter
+      path: skills/wiki-sync
   mcp: []

@@ -1,0 +1,68 @@
+filters:
+  and:
+    - file.ext == "md"
+formulas:
+  age_days: if(verified, (today() - date(verified)).days, "")
+properties:
+  file.basename:
+    displayName: Página
+  type:
+    displayName: Tipo
+  area:
+    displayName: Área
+  verified:
+    displayName: Verificado em
+  pair:
+    displayName: Par
+  formula.age_days:
+    displayName: Idade (dias)
+views:
+  - type: table
+    name: Catálogo por área
+    groupBy:
+      property: area
+      direction: ASC
+    order:
+      - file.basename
+      - type
+      - verified
+  - type: table
+    name: Pares core/ui
+    filters:
+      and:
+        - pair
+    groupBy:
+      property: area
+      direction: ASC
+    order:
+      - file.basename
+      - type
+      - pair
+  - type: table
+    name: Atualização
+    order:
+      - file.basename
+      - area
+      - verified
+      - formula.age_days
+    sort:
+      - property: verified
+        direction: ASC
+  - type: table
+    name: Em andamento
+    filters:
+      and:
+        - file.hasTag("status/wip")
+    order:
+      - file.basename
+      - area
+      - type
+  - type: table
+    name: Neste domínio
+    filters:
+      and:
+        - area == this.area
+        - file.basename != this.file.basename
+    order:
+      - file.basename
+      - type

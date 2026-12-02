@@ -20,6 +20,7 @@ calculadora
 # macOS
 # ----------------------------
 .DS_Store
+/.obsidian/
 .AppleDouble
 .LSOverride
 ._*

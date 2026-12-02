@@ -173,46 +173,42 @@ cowboy/
 ├── README-en.md                        ← 英语版本
 ├── README-zh.md                        ← 本文件
 ├── AGENTS.md                           ← 全局代理指令
+├── CLAUDE.md                           ← Claude Code 专用规则
 ├── LICENSE                             ← MIT 许可证
 ├── CONTRIBUTING.md                     ← 贡献指南
 ├── SECURITY.md                         ← 安全政策
 ├── CODE_OF_CONDUCT.md                  ← 行为准则
+├── Makefile                            ← 构建、测试和 APM 安装
+├── apm.yml / apm.lock.yaml             ← Harness 清单和锁文件
 ├── src/
 │   └── CALCULADORA.cbl                 ← COBOL 程序
 ├── tests/
 │   ├── fitness/                        ← 架构适应度函数（传感器）
 │   └── unit/                           ← 计算器功能单元测试
 ├── docs/
-│   ├── TUTORIAL.md                     ← 分步教程
-│   └── LEITURA_VOZ_ALTA.md             ← 大声阅读版本
+│   ├── index.md                        ← Wiki 目录
+│   ├── AGENTS.md                       ← Wiki schema 和操作
+│   ├── overview.md / setup.md
+│   ├── structure.md / architecture.md
+│   ├── calculadora.md / tutorial.md
+│   ├── apm.md / collaboration.md
+│   └── log.md                            ← 只追加历史
 └── .github/
     ├── copilot-instructions.md         ← Copilot 指令
-    ├── agents/
-    │   ├── cobol-vibecoder.agent.md        ← 编排代理
-    │   ├── cobol-planner.agent.md          ← 计划代理
-    │   ├── cobol-coder.agent.md            ← 编程代理
-    │   ├── cobol-reviewer.agent.md         ← 审查代理
-    │   └── readme-writer.agent.md          ← 文档代理
-    ├── skills/
-    │   ├── cobol-calculadora/
-    │   │   └── SKILL.md                    ← COBOL 技能
-    │   └── readme-manutencao/
-    │       └── SKILL.md                    ← README 维护技能
-    ├── prompts/
-    │   ├── criar-programa.prompt.md        ← 提示词：创建程序
-    │   ├── implementar-soma.prompt.md      ← 提示词：实现加法
-    │   ├── implementar-subtracao.prompt.md ← 提示词：实现减法
-    │   ├── implementar-log.prompt.md       ← 提示词：实现对数
-    │   ├── testar-programa.prompt.md       ← 提示词：测试程序
-    │   ├── atualizar-readme.prompt.md      ← 提示词：更新 README
-    │   └── manutencao-repositorio.prompt.md ← 提示词：仓库维护
     ├── ISSUE_TEMPLATE/                 ← Issue 模板
-    └── PULL_REQUEST_TEMPLATE/          ← PR 模板
+    ├── PULL_REQUEST_TEMPLATE/          ← PR 模板
+    ├── skills/conversa-release/
+    └── workflows/                      ← CI
 ```
+
+APM 安装的代理和提示词目录是由工具生成、并被 Git 忽略的输出。
 
 ---
 
 ## 如何使用教程 📖
+
+更新后的教程位于 [docs/tutorial.md](./docs/tutorial.md)；当前架构和行为请参阅
+[项目 wiki](./docs/index.md)。
 
 ### 第一步 — 准备环境
 

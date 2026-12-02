@@ -171,49 +171,43 @@ Os diretórios `.claude/` e `.github/` gerados pelo APM são saída de build. Pa
 cowboy/
 ├── README.md                           ← Você está aqui
 ├── AGENTS.md                           ← Instruções globais para agentes
+├── CLAUDE.md                           ← Regras específicas do Claude Code
 ├── LICENSE                             ← Licença MIT
 ├── CONTRIBUTING.md                     ← Como contribuir
 ├── SECURITY.md                         ← Política de segurança
 ├── CODE_OF_CONDUCT.md                  ← Código de conduta
+├── Makefile                            ← Build, testes e instalação APM
+├── apm.yml / apm.lock.yaml             ← Manifesto e lockfile do harness
 ├── src/
 │   └── CALCULADORA.cbl                 ← Programa COBOL
 ├── tests/
 │   ├── fitness/                        ← Fitness functions de arquitetura (sensores)
 │   └── unit/                           ← Testes unitários funcionais da calculadora
 ├── docs/
-│   ├── TUTORIAL.md                     ← Tutorial passo a passo
-│   └── LEITURA_VOZ_ALTA.md             ← Versão para leitura em voz alta
+│   ├── index.md                        ← Catálogo da wiki
+│   ├── AGENTS.md                       ← Schema e operações da wiki
+│   ├── overview.md / setup.md
+│   ├── structure.md / architecture.md
+│   ├── calculadora.md / tutorial.md
+│   ├── apm.md / collaboration.md
+│   └── log.md                            ← Histórico append-only
 └── .github/
     ├── copilot-instructions.md         ← Instruções do Copilot
-    ├── agents/
-    │   ├── cobol-vibecoder.agent.md        ← Agente orquestrador
-    │   ├── cobol-planner.agent.md          ← Agente planejador
-    │   ├── cobol-coder.agent.md            ← Agente programador
-    │   ├── cobol-reviewer.agent.md         ← Agente revisor
-    │   └── readme-writer.agent.md          ← Agente de documentação
-    ├── skills/
-    │   ├── cobol-calculadora/
-    │   │   └── SKILL.md                    ← Skill de COBOL
-    │   └── readme-manutencao/
-    │       └── SKILL.md                    ← Skill de READMEs
-    ├── prompts/
-    │   ├── criar-programa.prompt.md        ← Prompt: criar programa
-    │   ├── implementar-soma.prompt.md      ← Prompt: implementar soma
-    │   ├── implementar-subtracao.prompt.md ← Prompt: implementar subtração
-    │   ├── implementar-log.prompt.md       ← Prompt: implementar logaritmo
-    │   ├── testar-programa.prompt.md       ← Prompt: testar programa
-    │   ├── atualizar-readme.prompt.md      ← Prompt: atualizar READMEs
-    │   └── manutencao-repositorio.prompt.md ← Prompt: manutenção do repositório
     ├── ISSUE_TEMPLATE/
-    │   ├── bug_report.yml
-    │   └── feature_request.yml
-    └── PULL_REQUEST_TEMPLATE/
-        └── pull_request_template.md        ← Template de PR
+    ├── PULL_REQUEST_TEMPLATE/
+    ├── skills/conversa-release/
+    └── workflows/                      ← CI
 ```
+
+Os diretórios de agentes e prompts instalados pelo APM são saídas geradas e
+ignoradas pelo Git.
 
 ---
 
 ## Como usar o tutorial 📖
+
+O roteiro atualizado está em [docs/tutorial.md](./docs/tutorial.md); consulte a
+[wiki](./docs/index.md) para a arquitetura e o comportamento atual.
 
 Este tutorial pode ser feito de **3 formas**, cada uma explorando um nível distinto do GitHub Copilot. Escolha a que mais combina com você — ou faça as três.
 

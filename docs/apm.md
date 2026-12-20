@@ -1,7 +1,7 @@
 ---
 type: process
 area: tooling
-verified: 2026-12-02
+verified: 2026-12-20
 aliases: [Agent Package Manager, harness distribution]
 tags: [tool/apm, audience/agents]
 ---
@@ -11,8 +11,8 @@ tags: [tool/apm, audience/agents]
 O repositório declara suas dependências de harness em `apm.yml` e fornece
 alvos Make para instalá-las. A configuração atualmente lista o pacote
 `emilianoeloi/apm` na versão `v0.1.0`, além das skills `llm-wiki` e `wiki-sync`
-do repositório `emilianoeloi/llm-wiki`, referenciadas pela branch
-`fix/llm-wiki-skill-frontmatter`.
+do repositório `allanscofield/llm-wiki`, referenciadas pela branch `main`.
+A correção de frontmatter do PR #1 foi incorporada a essa branch.
 
 O `apm.lock.yaml` registra a resolução das dependências. O conteúdo efetivo
 instalado pode ser encontrado localmente em `apm_modules/`, que é ignorado pelo

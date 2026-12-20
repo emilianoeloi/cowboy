@@ -19,6 +19,32 @@ implementações estão no `Makefile`.
 - GNU Make para os comandos abaixo.
 - Opcional: CLI do APM para instalar o harness declarado em `apm.yml`.
 
+## Instalar no Windows com WSL
+
+O caminho recomendado para Windows é usar Ubuntu no WSL. O WSL pode ser
+instalado no Windows 10 versão 2004 (build 19041) ou posterior e no Windows 11.
+Consulte as [instruções oficiais da Microsoft](https://learn.microsoft.com/en-us/windows/wsl/install).
+
+1. Abra o PowerShell como Administrador e execute:
+
+   ```powershell
+   wsl --install
+   ```
+
+2. Reinicie o computador quando solicitado. Na primeira abertura do Ubuntu,
+   crie um usuário e uma senha Linux.
+3. No terminal do Ubuntu, instale e verifique o compilador:
+
+   ```bash
+   sudo apt-get update
+   sudo apt-get install gnucobol
+   cobc --version
+   ```
+
+Execute `make`, `cobc` e o binário da calculadora no terminal do Ubuntu/WSL,
+não no Git Bash. O WSL instala Ubuntu por padrão; se já houver uma distribuição
+configurada, consulte a página da Microsoft para instalar ou selecionar Ubuntu.
+
 ## Comandos
 
 | Comando | Resultado |

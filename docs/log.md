@@ -45,3 +45,10 @@ Formato: `## [YYYY-MM-DD] tipo | título` (tipos: `bootstrap`, `ingest`,
   dependência raiz e uma subpasta do mesmo repositório.
 - O workflow abre e atualiza PRs de release; o merge e a publicação continuam
   dependendo de aprovação humana.
+
+## [2026-12-20] project | Instalação do GnuCOBOL no Windows
+
+- Documentado o WSL com Ubuntu como caminho recomendado para instalar o
+  GnuCOBOL no Windows, incluindo os comandos de instalação e verificação.
+- Sincronizadas as instruções dos READMEs em português, inglês e chinês,
+  `docs/setup.md` e as mensagens de ajuda do `Makefile`, em resposta à issue #11.

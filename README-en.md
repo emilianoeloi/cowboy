@@ -125,6 +125,27 @@ sudo apt-get install gnucobol
 cobc --version
 ```
 
+### Windows (via WSL)
+
+On Windows 10 version 2004 (build 19041) or later, or Windows 11, open
+PowerShell as Administrator and install WSL. See Microsoft's
+[official WSL instructions](https://learn.microsoft.com/en-us/windows/wsl/install):
+
+```powershell
+wsl --install
+```
+
+Restart when prompted. Open Ubuntu from the Start menu, create your Linux user,
+and install GnuCOBOL in the Ubuntu terminal:
+
+```bash
+sudo apt-get update
+sudo apt-get install gnucobol
+cobc --version
+```
+
+Use the Ubuntu/WSL terminal to build and run the project.
+
 ---
 
 ## Installation and usage 🚀
@@ -263,6 +284,6 @@ MIT © [cowboy contributors](./LICENSE)
 
 *Not a single line of COBOL was typed manually in this project.*
 
-*"Any sufficiently advanced technology is indistinguishable from magic."* — Isaac Asimov
+*"Self-education is, I firmly believe, the only kind of education there is."* — Isaac Asimov
 
 </div>

@@ -46,7 +46,9 @@ syntax: ## Valida a sintaxe do código COBOL com GnuCOBOL (cobc)
 		echo "✔ Sintaxe válida em $(SRC)."; \
 	else \
 		echo "⚠ GnuCOBOL ($(COBC)) não encontrado no PATH."; \
-		echo "Instale via 'brew install gnu-cobol' (macOS) ou 'sudo apt install gnucobol' (Linux)."; \
+		echo "macOS: 'brew install gnucobol'; Linux/Ubuntu no WSL: 'sudo apt install gnucobol'."; \
+		echo "Windows: PowerShell (Admin): 'wsl --install'; reinicie e abra o Ubuntu."; \
+		echo "No Ubuntu/WSL: 'sudo apt install gnucobol'."; \
 		exit 1; \
 	fi
 
@@ -57,7 +59,9 @@ build: ## Compila o programa COBOL para binário executável
 		echo "✔ Compilação concluída: ./$(BIN)"; \
 	else \
 		echo "⚠ GnuCOBOL ($(COBC)) não encontrado no PATH."; \
-		echo "Instale via 'brew install gnu-cobol' (macOS) ou 'sudo apt install gnucobol' (Linux)."; \
+		echo "macOS: 'brew install gnucobol'; Linux/Ubuntu no WSL: 'sudo apt install gnucobol'."; \
+		echo "Windows: PowerShell (Admin): 'wsl --install'; reinicie e abra o Ubuntu."; \
+		echo "No Ubuntu/WSL: 'sudo apt install gnucobol'."; \
 		exit 1; \
 	fi
 

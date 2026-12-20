@@ -36,3 +36,12 @@ Formato: `## [YYYY-MM-DD] tipo | título` (tipos: `bootstrap`, `ingest`,
 - As skills `llm-wiki` e `wiki-sync` agora usam `allanscofield/llm-wiki#main`,
   onde o PR #1 de correção do frontmatter foi incorporado.
 - Removido o alvo `vscode`, alias depreciado de `copilot`.
+
+## [2026-12-20] project | Automação de PRs de release
+
+- Adicionado o skill `ci-automerge` como dependência do APM e aplicadas suas
+  orientações de Conventional Commits e release-please.
+- O skill usa um snapshot local do APM `v2.6.0` para evitar colisão entre uma
+  dependência raiz e uma subpasta do mesmo repositório.
+- O workflow abre e atualiza PRs de release; o merge e a publicação continuam
+  dependendo de aprovação humana.

@@ -4,6 +4,21 @@ manifest_targets:
 - claude
 - copilot
 dependencies:
+- repo_url: _local/ci-automerge
+  name: ci-automerge
+  version: unknown
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/ci-automerge
+  - .agents/skills/ci-automerge/SKILL.md
+  - .claude/skills/ci-automerge
+  - .claude/skills/ci-automerge/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/ci-automerge/SKILL.md: sha256:4bada5a69c29854aadc9f3d001630af93a910c8ff65a0e5612b450c4b459ff31
+    .claude/skills/ci-automerge/SKILL.md: sha256:4bada5a69c29854aadc9f3d001630af93a910c8ff65a0e5612b450c4b459ff31
+  source: local
+  local_path: ./.apm/skills/ci-automerge
+  content_hash: sha256:5baf58c5d04b30eed5468e28378d758b36396794780d38e99976ef16b0f75ddd
 - repo_url: allanscofield/llm-wiki
   name: llm-wiki
   host: github.com
@@ -343,6 +358,26 @@ deployments:
   content_hash: sha256:125386113324fd42cb369c00767d961cf8239def9723588b10914f2d42f7f8f2
 - kind: project-relative
   target: claude
+  value: .claude/skills/ci-automerge
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/skills/ci-automerge
+  - .
+  active_owner: ./.apm/skills/ci-automerge
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ci-automerge/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/skills/ci-automerge
+  - .
+  active_owner: ./.apm/skills/ci-automerge
+  content_hash: sha256:4bada5a69c29854aadc9f3d001630af93a910c8ff65a0e5612b450c4b459ff31
+- kind: project-relative
+  target: claude
   value: .claude/skills/cobol-calculadora
   runtime: null
   scope: project
@@ -647,6 +682,26 @@ deployments:
   - emilianoeloi/apm
   active_owner: emilianoeloi/apm
   content_hash: sha256:125386113324fd42cb369c00767d961cf8239def9723588b10914f2d42f7f8f2
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/ci-automerge
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/skills/ci-automerge
+  - .
+  active_owner: ./.apm/skills/ci-automerge
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/ci-automerge/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/skills/ci-automerge
+  - .
+  active_owner: ./.apm/skills/ci-automerge
+  content_hash: sha256:4bada5a69c29854aadc9f3d001630af93a910c8ff65a0e5612b450c4b459ff31
 - kind: project-relative
   target: copilot
   value: .agents/skills/cobol-calculadora
@@ -1052,3 +1107,11 @@ deployments:
   - emilianoeloi/apm
   active_owner: emilianoeloi/apm
   content_hash: sha256:441986ee2bed235595d77581d2f25850429be0ad77d73e364295e46937cf1690
+local_deployed_files:
+- .agents/skills/ci-automerge
+- .agents/skills/ci-automerge/SKILL.md
+- .claude/skills/ci-automerge
+- .claude/skills/ci-automerge/SKILL.md
+local_deployed_file_hashes:
+  .agents/skills/ci-automerge/SKILL.md: sha256:4bada5a69c29854aadc9f3d001630af93a910c8ff65a0e5612b450c4b459ff31
+  .claude/skills/ci-automerge/SKILL.md: sha256:4bada5a69c29854aadc9f3d001630af93a910c8ff65a0e5612b450c4b459ff31

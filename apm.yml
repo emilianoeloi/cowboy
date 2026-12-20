@@ -13,4 +13,5 @@ dependencies:
     - git: allanscofield/llm-wiki
       ref: main
       path: skills/wiki-sync
+    - ./.apm/skills/ci-automerge
   mcp: []

@@ -2,6 +2,9 @@
 
 import json
 import re
+import shutil
+import subprocess
+import textwrap
 import unittest
 from pathlib import Path
 
@@ -70,6 +73,8 @@ class TestReleaseConfiguration(unittest.TestCase):
             r"(\([a-z0-9._/-]+\))?!?: .+"
         )
         self.assertIn(title_pattern, self.title_workflow)
+        self.assertIn(f"TITLE_PATTERN='{title_pattern}'", self.title_workflow)
+        self.assertIn("=~ $TITLE_PATTERN", self.title_workflow)
         valid_titles = (
             "fix: correct a bug",
             "feat(calc): add logarithms",
@@ -79,6 +84,41 @@ class TestReleaseConfiguration(unittest.TestCase):
             self.assertRegex(title, title_pattern)
         for title in ("fix:", "feature: add a feature", "fix : incorrect spacing"):
             self.assertNotRegex(title, title_pattern)
+
+    def test_pull_request_title_workflow_runs_in_bash(self) -> None:
+            bash = shutil.which("bash")
+            if bash is None:
+                self.skipTest("bash is unavailable")
+
+            script_marker = "        run: |\n"
+            self.assertIn(script_marker, self.title_workflow)
+            script = textwrap.dedent(self.title_workflow.split(script_marker, 1)[1])
+            syntax = subprocess.run(
+                [bash, "-n"],
+                input=script,
+                text=True,
+                capture_output=True,
+                check=False,
+            )
+            self.assertEqual(syntax.returncode, 0, syntax.stderr)
+
+            for title, expected_status in (
+                ("feat(ci): automate releases", 0),
+                ("fix:", 1),
+            ):
+                with self.subTest(title=title):
+                    result = subprocess.run(
+                        [bash, "-c", script],
+                        env={"PR_TITLE": title},
+                        text=True,
+                        capture_output=True,
+                        check=False,
+                    )
+                    self.assertEqual(
+                        result.returncode,
+                        expected_status,
+                        result.stderr + result.stdout,
+                    )
 
 
 if __name__ == "__main__":

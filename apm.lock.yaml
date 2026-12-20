@@ -1,6 +1,89 @@
-lockfile_version: '1'
-apm_version: 0.35.0
+lockfile_version: '4'
+apm_version: 0.39.0
+manifest_targets:
+- claude
+- copilot
 dependencies:
+- repo_url: allanscofield/llm-wiki
+  name: llm-wiki
+  host: github.com
+  resolved_commit: 495920946f1098d8d8114245b17b0ba840cc46f1
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/llm-wiki
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/llm-wiki
+  - .agents/skills/llm-wiki/LICENSE
+  - .agents/skills/llm-wiki/SKILL.md
+  - .agents/skills/llm-wiki/references/audit.md
+  - .agents/skills/llm-wiki/references/bootstrap.md
+  - .agents/skills/llm-wiki/references/pattern.md
+  - .agents/skills/llm-wiki/references/templates.md
+  - .agents/skills/llm-wiki/scripts/audit.py
+  - .claude/skills/llm-wiki
+  - .claude/skills/llm-wiki/LICENSE
+  - .claude/skills/llm-wiki/SKILL.md
+  - .claude/skills/llm-wiki/references/audit.md
+  - .claude/skills/llm-wiki/references/bootstrap.md
+  - .claude/skills/llm-wiki/references/pattern.md
+  - .claude/skills/llm-wiki/references/templates.md
+  - .claude/skills/llm-wiki/scripts/audit.py
+  deployed_file_hashes:
+    .agents/skills/llm-wiki/LICENSE: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
+    .agents/skills/llm-wiki/SKILL.md: sha256:dc7835809c37478a71190b3554c46be01a039211854132e7fd1d996b6ab75515
+    .agents/skills/llm-wiki/references/audit.md: sha256:d822226e9aca8cf194baed7b219821d1ec53f2405639d7800945001799c3ace8
+    .agents/skills/llm-wiki/references/bootstrap.md: sha256:15f45f8844debf8aef9a45b75ea1bb9c1960303da35ecf244e32d551f36a0a3c
+    .agents/skills/llm-wiki/references/pattern.md: sha256:ffa61a71ac88f147c64aaaf32531538e83091a3e104c41bcb4876e0eab3aae0f
+    .agents/skills/llm-wiki/references/templates.md: sha256:4803e2ff119a122a2ca3351b8ef3bcc9a1ee476b561c0e841a93d19f6ab10722
+    .agents/skills/llm-wiki/scripts/audit.py: sha256:7b507a24988d73f7b9a4d8151730d47a2311f77ad43dd85aed41953ac68be811
+    .claude/skills/llm-wiki/LICENSE: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
+    .claude/skills/llm-wiki/SKILL.md: sha256:dc7835809c37478a71190b3554c46be01a039211854132e7fd1d996b6ab75515
+    .claude/skills/llm-wiki/references/audit.md: sha256:d822226e9aca8cf194baed7b219821d1ec53f2405639d7800945001799c3ace8
+    .claude/skills/llm-wiki/references/bootstrap.md: sha256:15f45f8844debf8aef9a45b75ea1bb9c1960303da35ecf244e32d551f36a0a3c
+    .claude/skills/llm-wiki/references/pattern.md: sha256:ffa61a71ac88f147c64aaaf32531538e83091a3e104c41bcb4876e0eab3aae0f
+    .claude/skills/llm-wiki/references/templates.md: sha256:4803e2ff119a122a2ca3351b8ef3bcc9a1ee476b561c0e841a93d19f6ab10722
+    .claude/skills/llm-wiki/scripts/audit.py: sha256:7b507a24988d73f7b9a4d8151730d47a2311f77ad43dd85aed41953ac68be811
+  content_hash: sha256:4c43be672d1fcea0cc84d1687c02e5ef3c13ee672cf29c7c6b206a25c4307dcb
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
+- repo_url: allanscofield/llm-wiki
+  name: wiki-sync
+  host: github.com
+  resolved_commit: 495920946f1098d8d8114245b17b0ba840cc46f1
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/wiki-sync
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/wiki-sync
+  - .agents/skills/wiki-sync/LICENSE
+  - .agents/skills/wiki-sync/SKILL.md
+  - .agents/skills/wiki-sync/references/provenance.md
+  - .agents/skills/wiki-sync/references/reviewer-prompt.md
+  - .claude/skills/wiki-sync
+  - .claude/skills/wiki-sync/LICENSE
+  - .claude/skills/wiki-sync/SKILL.md
+  - .claude/skills/wiki-sync/references/provenance.md
+  - .claude/skills/wiki-sync/references/reviewer-prompt.md
+  deployed_file_hashes:
+    .agents/skills/wiki-sync/LICENSE: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
+    .agents/skills/wiki-sync/SKILL.md: sha256:991b512ed0fcda9739f2c459b3653b889713eae0a8e12c7ccc5625242e24d76d
+    .agents/skills/wiki-sync/references/provenance.md: sha256:2c05158a80c6f643dab41df57fcd386cbc137a9575cfb9b5fdaa08f474020b36
+    .agents/skills/wiki-sync/references/reviewer-prompt.md: sha256:6a4a48dbcb1efa8a3c6b3c06ea4ea87353301d2a3a538597484fb4c84597d13f
+    .claude/skills/wiki-sync/LICENSE: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
+    .claude/skills/wiki-sync/SKILL.md: sha256:991b512ed0fcda9739f2c459b3653b889713eae0a8e12c7ccc5625242e24d76d
+    .claude/skills/wiki-sync/references/provenance.md: sha256:2c05158a80c6f643dab41df57fcd386cbc137a9575cfb9b5fdaa08f474020b36
+    .claude/skills/wiki-sync/references/reviewer-prompt.md: sha256:6a4a48dbcb1efa8a3c6b3c06ea4ea87353301d2a3a538597484fb4c84597d13f
+  content_hash: sha256:66e83483cc6cb30042a13948c73bb50f08114986c7657669e87081dfc9e049bf
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
 - repo_url: emilianoeloi/apm
   name: harness
   host: github.com
@@ -126,56 +209,11 @@ dependencies:
     .github/prompts/implementar-subtracao.prompt.md: sha256:0cf24f05de01afbdf9fb938314a1dada57bd1af86cb0455250857e4056215b68
     .github/prompts/manutencao-repositorio.prompt.md: sha256:5669e9408ff0cfc7700fbeceb74691e0f37093731d68523f1fc7ef31bfe728b7
     .github/prompts/testar-programa.prompt.md: sha256:441986ee2bed235595d77581d2f25850429be0ad77d73e364295e46937cf1690
-  content_hash: sha256:b21919f24bb89cc7e4b096ef8eb184096164d4566bb404f2df942c99d396afda
+  content_hash: sha256:660eb1750cb09686d505bbfc2d23d32adb8e8079061212eba3372ce2616244cc
+  package_targets:
+  - claude
+  - copilot
   declared_license: MIT
-- repo_url: emilianoeloi/llm-wiki
-  name: llm-wiki
-  host: github.com
-  resolved_commit: 3b034a9f32e72654405d37fcd98096c485287ae0
-  resolved_ref: fix/llm-wiki-skill-frontmatter
-  version: unknown
-  virtual_path: skills/llm-wiki
-  is_virtual: true
-  package_type: claude_skill
-  deployed_files:
-  - .agents/skills/llm-wiki
-  - .agents/skills/llm-wiki/SKILL.md
-  - .agents/skills/llm-wiki/references/audit.md
-  - .agents/skills/llm-wiki/references/bootstrap.md
-  - .agents/skills/llm-wiki/references/pattern.md
-  - .agents/skills/llm-wiki/references/templates.md
-  - .agents/skills/llm-wiki/scripts/audit.py
-  - .claude/skills/llm-wiki
-  - .claude/skills/llm-wiki/SKILL.md
-  - .claude/skills/llm-wiki/references/audit.md
-  - .claude/skills/llm-wiki/references/bootstrap.md
-  - .claude/skills/llm-wiki/references/pattern.md
-  - .claude/skills/llm-wiki/references/templates.md
-  - .claude/skills/llm-wiki/scripts/audit.py
-  deployed_file_hashes:
-    .agents/skills/llm-wiki/SKILL.md: sha256:dc7835809c37478a71190b3554c46be01a039211854132e7fd1d996b6ab75515
-    .agents/skills/llm-wiki/references/audit.md: sha256:a4b561a0130f8bc2cdcc816c567b1a930fa0114e1f428337c2c0f0a122a6f494
-    .agents/skills/llm-wiki/references/bootstrap.md: sha256:665352ce57cf502ff27e4c32ef0a1a6d2af236beb42a34b4c55bfbac071c05b4
-    .agents/skills/llm-wiki/references/pattern.md: sha256:ffa61a71ac88f147c64aaaf32531538e83091a3e104c41bcb4876e0eab3aae0f
-    .agents/skills/llm-wiki/references/templates.md: sha256:f20352fc1601e169674d5490f634a519513483c8af9dc5781ed14a0297bcb2ef
-    .agents/skills/llm-wiki/scripts/audit.py: sha256:7b507a24988d73f7b9a4d8151730d47a2311f77ad43dd85aed41953ac68be811
-    .claude/skills/llm-wiki/SKILL.md: sha256:dc7835809c37478a71190b3554c46be01a039211854132e7fd1d996b6ab75515
-    .claude/skills/llm-wiki/references/audit.md: sha256:a4b561a0130f8bc2cdcc816c567b1a930fa0114e1f428337c2c0f0a122a6f494
-    .claude/skills/llm-wiki/references/bootstrap.md: sha256:665352ce57cf502ff27e4c32ef0a1a6d2af236beb42a34b4c55bfbac071c05b4
-    .claude/skills/llm-wiki/references/pattern.md: sha256:ffa61a71ac88f147c64aaaf32531538e83091a3e104c41bcb4876e0eab3aae0f
-    .claude/skills/llm-wiki/references/templates.md: sha256:f20352fc1601e169674d5490f634a519513483c8af9dc5781ed14a0297bcb2ef
-    .claude/skills/llm-wiki/scripts/audit.py: sha256:7b507a24988d73f7b9a4d8151730d47a2311f77ad43dd85aed41953ac68be811
-  content_hash: sha256:2c93d9f5e7120ce12f1b508c0b519c6c1653015fdeba7e6a5ba8424bf17cd237
-- repo_url: emilianoeloi/llm-wiki
-  name: wiki-sync
-  host: github.com
-  resolved_commit: 3b034a9f32e72654405d37fcd98096c485287ae0
-  resolved_ref: fix/llm-wiki-skill-frontmatter
-  version: unknown
-  virtual_path: skills/wiki-sync
-  is_virtual: true
-  package_type: claude_skill
-  content_hash: sha256:331a6a8ba61f01cc642f74961783c742eb9d21e2770a48ecff203c817bd483b2
 deployments:
 - kind: project-relative
   target: claude
@@ -408,17 +446,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/llm-wiki/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
+  content_hash: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
 - kind: project-relative
   target: claude
   value: .claude/skills/llm-wiki/SKILL.md
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
   content_hash: sha256:dc7835809c37478a71190b3554c46be01a039211854132e7fd1d996b6ab75515
 - kind: project-relative
   target: claude
@@ -426,26 +473,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
-  content_hash: sha256:a4b561a0130f8bc2cdcc816c567b1a930fa0114e1f428337c2c0f0a122a6f494
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
+  content_hash: sha256:d822226e9aca8cf194baed7b219821d1ec53f2405639d7800945001799c3ace8
 - kind: project-relative
   target: claude
   value: .claude/skills/llm-wiki/references/bootstrap.md
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
-  content_hash: sha256:665352ce57cf502ff27e4c32ef0a1a6d2af236beb42a34b4c55bfbac071c05b4
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
+  content_hash: sha256:15f45f8844debf8aef9a45b75ea1bb9c1960303da35ecf244e32d551f36a0a3c
 - kind: project-relative
   target: claude
   value: .claude/skills/llm-wiki/references/pattern.md
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
   content_hash: sha256:ffa61a71ac88f147c64aaaf32531538e83091a3e104c41bcb4876e0eab3aae0f
 - kind: project-relative
   target: claude
@@ -453,17 +500,17 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
-  content_hash: sha256:f20352fc1601e169674d5490f634a519513483c8af9dc5781ed14a0297bcb2ef
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
+  content_hash: sha256:4803e2ff119a122a2ca3351b8ef3bcc9a1ee476b561c0e841a93d19f6ab10722
 - kind: project-relative
   target: claude
   value: .claude/skills/llm-wiki/scripts/audit.py
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
   content_hash: sha256:7b507a24988d73f7b9a4d8151730d47a2311f77ad43dd85aed41953ac68be811
 - kind: project-relative
   target: claude
@@ -537,6 +584,51 @@ deployments:
   - emilianoeloi/apm
   active_owner: emilianoeloi/apm
   content_hash: sha256:33fe00cf4d24033e51e591bcecf58f37223591ac4c6496db26dcfd3bd11ad524
+- kind: project-relative
+  target: claude
+  value: .claude/skills/wiki-sync
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/wiki-sync/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
+- kind: project-relative
+  target: claude
+  value: .claude/skills/wiki-sync/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: sha256:991b512ed0fcda9739f2c459b3653b889713eae0a8e12c7ccc5625242e24d76d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/wiki-sync/references/provenance.md
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: sha256:2c05158a80c6f643dab41df57fcd386cbc137a9575cfb9b5fdaa08f474020b36
+- kind: project-relative
+  target: claude
+  value: .claude/skills/wiki-sync/references/reviewer-prompt.md
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: sha256:6a4a48dbcb1efa8a3c6b3c06ea4ea87353301d2a3a538597484fb4c84597d13f
 - kind: project-relative
   target: copilot
   value: .agents/skills/architecture-fitness-functions
@@ -660,17 +752,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
   content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/llm-wiki/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
+  content_hash: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
 - kind: project-relative
   target: copilot
   value: .agents/skills/llm-wiki/SKILL.md
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
   content_hash: sha256:dc7835809c37478a71190b3554c46be01a039211854132e7fd1d996b6ab75515
 - kind: project-relative
   target: copilot
@@ -678,26 +779,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
-  content_hash: sha256:a4b561a0130f8bc2cdcc816c567b1a930fa0114e1f428337c2c0f0a122a6f494
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
+  content_hash: sha256:d822226e9aca8cf194baed7b219821d1ec53f2405639d7800945001799c3ace8
 - kind: project-relative
   target: copilot
   value: .agents/skills/llm-wiki/references/bootstrap.md
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
-  content_hash: sha256:665352ce57cf502ff27e4c32ef0a1a6d2af236beb42a34b4c55bfbac071c05b4
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
+  content_hash: sha256:15f45f8844debf8aef9a45b75ea1bb9c1960303da35ecf244e32d551f36a0a3c
 - kind: project-relative
   target: copilot
   value: .agents/skills/llm-wiki/references/pattern.md
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
   content_hash: sha256:ffa61a71ac88f147c64aaaf32531538e83091a3e104c41bcb4876e0eab3aae0f
 - kind: project-relative
   target: copilot
@@ -705,17 +806,17 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
-  content_hash: sha256:f20352fc1601e169674d5490f634a519513483c8af9dc5781ed14a0297bcb2ef
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
+  content_hash: sha256:4803e2ff119a122a2ca3351b8ef3bcc9a1ee476b561c0e841a93d19f6ab10722
 - kind: project-relative
   target: copilot
   value: .agents/skills/llm-wiki/scripts/audit.py
   runtime: null
   scope: project
   owners:
-  - emilianoeloi/llm-wiki/skills/llm-wiki
-  active_owner: emilianoeloi/llm-wiki/skills/llm-wiki
+  - allanscofield/llm-wiki/skills/llm-wiki
+  active_owner: allanscofield/llm-wiki/skills/llm-wiki
   content_hash: sha256:7b507a24988d73f7b9a4d8151730d47a2311f77ad43dd85aed41953ac68be811
 - kind: project-relative
   target: copilot
@@ -789,6 +890,51 @@ deployments:
   - emilianoeloi/apm
   active_owner: emilianoeloi/apm
   content_hash: sha256:33fe00cf4d24033e51e591bcecf58f37223591ac4c6496db26dcfd3bd11ad524
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wiki-sync
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wiki-sync/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: sha256:17fd2f0c209f0d7c7864132b9be2452b5cc1e7c6d89bc590004bfd74316dc963
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wiki-sync/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: sha256:991b512ed0fcda9739f2c459b3653b889713eae0a8e12c7ccc5625242e24d76d
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wiki-sync/references/provenance.md
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: sha256:2c05158a80c6f643dab41df57fcd386cbc137a9575cfb9b5fdaa08f474020b36
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wiki-sync/references/reviewer-prompt.md
+  runtime: null
+  scope: project
+  owners:
+  - allanscofield/llm-wiki/skills/wiki-sync
+  active_owner: allanscofield/llm-wiki/skills/wiki-sync
+  content_hash: sha256:6a4a48dbcb1efa8a3c6b3c06ea4ea87353301d2a3a538597484fb4c84597d13f
 - kind: project-relative
   target: copilot
   value: .github/agents/cobol-coder.agent.md

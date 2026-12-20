@@ -30,3 +30,9 @@ Formato: `## [YYYY-MM-DD] tipo | título` (tipos: `bootstrap`, `ingest`,
 - Relatórios antigos de APM foram substituídos por apontadores para [[apm]].
   Alegações genéricas, dados pessoais e estados de credenciais ou tarefas que
   não representam o estado atual não foram migrados.
+
+## [2026-12-20] project | Atualização da origem das skills APM
+
+- As skills `llm-wiki` e `wiki-sync` agora usam `allanscofield/llm-wiki#main`,
+  onde o PR #1 de correção do frontmatter foi incorporado.
+- Removido o alvo `vscode`, alias depreciado de `copilot`.

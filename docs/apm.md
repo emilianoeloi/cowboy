@@ -13,6 +13,17 @@ alvos Make para instalá-las. A configuração atualmente lista o pacote
 `emilianoeloi/apm` na versão `v0.1.0`, além das skills `llm-wiki` e `wiki-sync`
 do repositório `allanscofield/llm-wiki`, referenciadas pela branch `main`.
 A correção de frontmatter do PR #1 foi incorporada a essa branch.
+O skill `ci-automerge` foi adicionado como pacote local em
+`.apm/skills/ci-automerge`, usando um snapshot do
+[`emilianoeloi/apm` em `v2.6.0`](https://github.com/emilianoeloi/apm/tree/v2.6.0/.apm/skills/ci-automerge).
+Essa cópia local evita declarar ao mesmo tempo o pacote raiz e uma subpasta do
+mesmo repositório, combinação que o APM rejeita.
+
+O skill fornece orientações de release com Conventional Commits e
+`release-please`. Neste repositório, o bot abre e atualiza o PR de release,
+mas não o mescla; o merge continua sendo uma aprovação humana. O `version` de
+`apm.yml` descreve o pacote APM e não é sincronizado com a versão de release
+do aplicativo.
 
 O `apm.lock.yaml` registra a resolução das dependências. O conteúdo efetivo
 instalado pode ser encontrado localmente em `apm_modules/`, que é ignorado pelo

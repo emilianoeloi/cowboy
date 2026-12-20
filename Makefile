@@ -10,7 +10,7 @@ COBC ?= cobc
 BIN ?= calculadora
 SRC ?= src/CALCULADORA.cbl
 
-.PHONY: help apm-install apm-frozen fitness test test-unit syntax build run smoke-test clean check
+.PHONY: help apm-install apm-frozen fitness test test-unit test-release-config syntax build run smoke-test clean check
 
 help: ## Exibe a lista de comandos disponíveis
 	@echo "=================================================================="
@@ -33,7 +33,11 @@ test-unit: build ## Executa a suíte de testes unitários funcionais da calculad
 	@echo "==> Executando Testes Unitários Funcionais..."
 	@$(PYTHON) -m unittest discover -s tests/unit -v
 
-test: fitness test-unit ## Executa todos os testes (fitness de arquitetura e unitários)
+test: fitness test-unit test-release-config ## Executa todos os testes (fitness, release e unitários)
+
+test-release-config: ## Valida a configuração de versionamento e release
+	@echo "==> Validando configuração de release..."
+	@$(PYTHON) -m unittest discover -s tests/release -v
 
 syntax: ## Valida a sintaxe do código COBOL com GnuCOBOL (cobc)
 	@if command -v $(COBC) >/dev/null 2>&1; then \

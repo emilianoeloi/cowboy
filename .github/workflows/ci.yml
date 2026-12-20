@@ -32,6 +32,10 @@ jobs:
         run: |
           make fitness
 
+      - name: Run Release Configuration Tests
+        run: |
+          make test-release-config
+
       - name: Validate COBOL Syntax
         run: |
           make syntax

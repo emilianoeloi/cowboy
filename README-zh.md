@@ -125,6 +125,27 @@ sudo apt-get install gnucobol
 cobc --version
 ```
 
+### Windows（通过 WSL）
+
+适用于 Windows 10 版本 2004（内部版本 19041）或更高版本，以及
+Windows 11。以管理员身份打开 PowerShell 并安装 WSL。另请参阅
+[Microsoft 官方 WSL 安装说明](https://learn.microsoft.com/en-us/windows/wsl/install)：
+
+```powershell
+wsl --install
+```
+
+按提示重启。从“开始”菜单打开 Ubuntu，创建 Linux 用户，然后在
+Ubuntu 终端中安装 GnuCOBOL：
+
+```bash
+sudo apt-get update
+sudo apt-get install gnucobol
+cobc --version
+```
+
+请在 Ubuntu/WSL 终端中编译和运行本项目。
+
 ---
 
 ## 快速开始 🚀
@@ -264,6 +285,6 @@ MIT © [cowboy contributors](./LICENSE)
 
 *本项目中没有人工手写过任何一行 COBOL。*
 
-*「任何足够先进的技术都与魔法无异。」* — 艾萨克·阿西莫夫
+*「自我教育，我坚信，是唯一真正存在的教育。」* — 艾萨克·阿西莫夫
 
 </div>
